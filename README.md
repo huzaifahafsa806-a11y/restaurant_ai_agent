@@ -1,9 +1,9 @@
 
-# 🍽️ Saffron Courtyard – AI Restaurant Assistant
+# 🍽️ Haveeli – AI Restaurant Assistant
 
 An intelligent AI-powered restaurant assistant built using **Python, Pydantic AI, Google Gemini, and Streamlit**.
 
-Saffron Courtyard provides customers with an interactive conversational experience to explore the restaurant menu, place food orders, make table reservations, and register complaints through an AI-powered assistant.
+Haveeli provides customers with an interactive conversational experience to explore the restaurant menu, place food orders, make table reservations, and register complaints through an AI-powered assistant.
 
 ## ✨ Key Features
 
@@ -125,7 +125,7 @@ restaurant_ai_agent/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Anushayhere18/restaurant_ai_agent.git
+git clone https://github.com/huzaifahafsa806-a11y/restaurant_ai_agent.git
 ```
 
 ### 2. Navigate to the Project Folder
@@ -224,7 +224,7 @@ The project combines conversational AI, tool calling, data validation, and CSV-b
 
 ## 👩‍💻 Developer
 
-**Project:** Saffron Courtyard – AI Restaurant Assistant
+**Project:** Haveeli – AI Restaurant Assistant
 
 **Framework:** Pydantic AI
 

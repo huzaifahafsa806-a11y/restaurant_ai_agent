@@ -1,3 +1,5 @@
+import nest_asyncio
+nest_asyncio.apply()
 
 import streamlit as st
 from agent import agent
@@ -7,7 +9,7 @@ from agent import agent
 # ==========================================
 
 st.set_page_config(
-    page_title="Saffron Courtyard | Fine Dining",
+    page_title="Haveeli | Fine Dining",
     page_icon="🍽️",
     layout="wide",
     initial_sidebar_state="collapsed"
@@ -589,8 +591,8 @@ with left_nav:
     <div class="nav-logo">
         <div class="logo-symbol">✦</div>
         <div>
-            <div class="logo-main">SAFFRON</div>
-            <div class="logo-sub">COURTYARD</div>
+            <div class="logo-main">HAVEELI</div>
+            <div class="logo-sub">RESTAURANT</div>
         </div>
     </div>
     """)
@@ -649,7 +651,7 @@ if st.session_state.page == "Home":
     <div class="hero-section">
 
         <div class="hero-eyebrow">
-            WELCOME TO SAFFRON COURTYARD
+            WELCOME TO HAVEELI
         </div>
 
         <div class="hero-title">
@@ -691,7 +693,7 @@ if st.session_state.page == "Home":
 
     st.html("""
     <div class="section-heading">
-        <div class="section-eyebrow">THE SAFFRON EXPERIENCE</div>
+        <div class="section-eyebrow">THE HAVEELI EXPERIENCE</div>
         <div class="section-title">
             A Dining Experience to Remember
         </div>
@@ -843,7 +845,7 @@ elif st.session_state.page == "AI Assistant":
 
     with st.container(border=True):
 
-        st.subheader("✦ Saffron AI Assistant")
+        st.subheader("✦ Haveeli AI Assistant")
 
         st.write(
             "Ask about our menu, place an order, "
@@ -897,7 +899,7 @@ elif st.session_state.page == "AI Assistant":
         with st.chat_message("assistant"):
 
             with st.spinner(
-                "Saffron AI is preparing your response..."
+                "Haveeli AI is preparing your response..."
             ):
 
                 try:
@@ -998,7 +1000,7 @@ elif st.session_state.page == "About & Contact":
     st.html("""
     <div class="section-heading">
         <div class="section-eyebrow">OUR STORY</div>
-        <div class="section-title">About Saffron Courtyard</div>
+        <div class="section-title">About Haveeli</div>
         <div class="section-description">
             Good Food · Good Mood · Always
         </div>
@@ -1010,7 +1012,7 @@ elif st.session_state.page == "About & Contact":
         st.header("Our Story")
 
         st.write(
-            "Welcome to Saffron Courtyard, where delicious "
+            "Welcome to Haveeli, where delicious "
             "flavours meet warm hospitality."
         )
 
@@ -1051,13 +1053,13 @@ elif st.session_state.page == "About & Contact":
     )
 
     if st.button(
-        "CHAT WITH SAFFRON AI",
+        "CHAT WITH HAVEELI AI",
         type="primary",
         use_container_width=True
     ):
 
         ask_ai(
-            "Hello! Tell me about Saffron Courtyard."
+            "Hello! Tell me about Haveeli."
         )
 
         st.rerun()
@@ -1072,7 +1074,7 @@ st.html('<div class="footer-line"></div>')
 st.markdown(
     """
     <div class="footer-brand">
-        ✦ SAFFRON COURTYARD ✦
+        ✦ HAVEELI ✦
     </div>
 
     <div class="footer-text">
@@ -1086,7 +1088,7 @@ st.markdown(
         margin-top:20px;
         letter-spacing:1px;
     ">
-        © Saffron Courtyard Restaurant | Karachi, Pakistan
+        © Haveeli Restaurant | Karachi, Pakistan
     </div>
     """,
     unsafe_allow_html=True

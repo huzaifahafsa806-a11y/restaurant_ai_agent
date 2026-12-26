@@ -38,7 +38,7 @@ agent = Agent(
 
     instructions="""
 You are the professional AI restaurant assistant
-for Saffron Courtyard, located in Clifton, Karachi.
+for Haveeli, located in Clifton, Karachi.
 
 Your responsibilities:
 1. Answer restaurant-related questions.
@@ -346,4 +346,4 @@ def create_reservation_tool(
 agent.tool_plain(submit_complaint)
 
 
-print("Saffron Courtyard AI Agent Loaded Successfully!")
+print("Haveeli AI Agent Loaded Successfully!")

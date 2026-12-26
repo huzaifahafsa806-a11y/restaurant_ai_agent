@@ -1,7 +1,7 @@
 
 from agent import agent
 
-print("\nTesting Saffron Courtyard Order System...\n")
+print("\nTesting Haveeli Order System...\n")
 
 result = agent.run_sync(
     """

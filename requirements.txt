@@ -1,3 +1,4 @@
 ﻿streamlit==1.69.0
 pydantic-ai-slim==2.84.0
 python-dotenv==1.2.4
+nest_asyncio
